@@ -45,7 +45,8 @@ This repository describes the hosted server; it doesn't contain its source code.
 
 | Tool | What it does | Inputs |
 |---|---|---|
-| `search_coupons` | Finds current coupon codes and deals by keyword, store and country | `query`, `store`, `country` (all optional) |
+| `search_coupons` | Finds current coupon codes and deals by keyword, store and country, optionally only Christmas or Black Friday offers | `query`, `store`, `season`, `country` (all optional) |
+| `get_biggest_discounts` | The biggest discounts right now, one per store: highest percentage off or most money off | `kind`, `season` (optional) |
 | `search_stores` | Finds stores by name or domain, with their number of current offers | `query` |
 | `get_store_offers` | Lists one store's current codes and deals, soonest ending first | `store`, `country` (optional) |
 | `search_products` | Finds products on sale by keyword, maximum price, currency and country | `query`, `max_price`, `currency`, `country` (optional) |
